@@ -196,7 +196,7 @@ Older changelog entries can be found in [CHANGELOG_OLD.md](CHANGELOG_OLD.md).
 
 MIT License
 
-Copyright (c) 2026 Marco Bertulies <berto74online@gmail.com>
+Copyright (c) 2026-2027 Marco Bertulies <berto74online@gmail.com>
 
 See [LICENSE](LICENSE) for the full license text.
 
